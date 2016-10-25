@@ -11,6 +11,7 @@ Astropy <http://docs.astropy.org/en/stable/time/>
 - Installation:
 `pip install --no-deps astropy`
 * Visual C++ 9.0 is required to properly install Astropy
+
 matplotlib <http://matplotlib.org/>
 * Allows for easy plot generation
 - Installation:
