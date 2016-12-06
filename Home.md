@@ -1,7 +1,8 @@
-### Welcome to the Orbital Trajectory Simulator Wiki!
+![](https://raw.githubusercontent.com/jagod101/OrbitalTrajectorySimulator/dev/Images/Logo.jpg) 
+## Welcome to the Orbital Trajectory Simulator Wiki!
 This is an ongoing project collaboration between Zach J. and Justin S.
 
-Our goal is to create a functioning Orbital Trajectory Simulator coded in Python, drawing upon a multitude of resources such as PyEphem and other Python Libraries.
+Our goal is to create a functioning Orbital Trajectory Simulator coded in Python, drawing upon a multitude of resources.
 
 This project is for Chapman's First-year Foundations Course "Space: The Final Frontier"
 
